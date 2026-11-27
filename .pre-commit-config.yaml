@@ -31,7 +31,7 @@ repos:
         args: [--max-line-length=80, --enable=all, --ignore=docs/_build]
 
 - repo: https://github.com/rstcheck/rstcheck
-  rev: v6.3.1 # should be replaced with the current verison
+  rev: v6.3.1 # should be replaced with the current version
   hooks:
     - id: rstcheck
       additional_dependencies: ['rstcheck[sphinx,toml]']
