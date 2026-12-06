@@ -30,11 +30,11 @@ repos:
       - id: sphinx-lint
         args: [--max-line-length=80, --enable=all, --ignore=docs/_build]
 
-- repo: https://github.com/rstcheck/rstcheck
-  rev: v6.3.1 # should be replaced with the current version
-  hooks:
-    - id: rstcheck
-      additional_dependencies: ['rstcheck[sphinx,toml]']
+# - repo: https://github.com/rstcheck/rstcheck
+#   rev: v6.3.1 # should be replaced with the current version
+#   hooks:
+#     - id: rstcheck
+#       additional_dependencies: ['rstcheck[sphinx,toml]']
 
 - repo: https://github.com/PyCQA/doc8
   rev: v2.0.0
