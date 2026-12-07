@@ -3,7 +3,7 @@ Artificial Targets Submission Template
 ######################################
 
 Source file:
-``sarcalnet_corner_reflector_submission_template_v1.7.0.dev1.xlsx``.
+``sarcalnet_corner_reflector_submission_template_v1.7.0.xlsx``.
 
 .. toctree::
 

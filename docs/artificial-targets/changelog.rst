@@ -3,7 +3,7 @@ Change History
 ##############
 
 *******************
-v1.7.0 (UNRELEASED)
+v1.7.0 (2026-12-07)
 *******************
 
 - Fix several typos.
@@ -11,29 +11,34 @@ v1.7.0 (UNRELEASED)
 - Improve formatting of description text and bullet lists.
 - Units are now in a dedicated row (4) in the sheets header.
 - New fields ("AC" and "AD") in "cr" sheet for "electronic delay" and the
-  relative accuracy.
+  relative accuracy (see https://github.com/sarcalnet/curation/issues/5).
 - The "Side length" files ("P") of the "cr" sheet is now mandatory only for
-  passive targets.
+  passive targets (see https://github.com/sarcalnet/WG-actions/issues/6).
 - The field "Reference RCS measurement expected accuracy" ("W") of the "cr"
-  sheet is no longer considered mandatory (see https://github.com/sarcalnet/WG-
-  actions/issues/3).
+  sheet is no longer considered mandatory (see
+  https://github.com/sarcalnet/WG-actions/issues/3).
 - The field "RCS accuracy determination method" ("AA") in the "cr" sheet is now
   considered mandatory only if the "Reference RCS measurement expected accuracy"
-  is actually provided.
-- New "Alignment mode" ("O") field in the "cr" sheet for AT pointing mode.
-- Add enumeration for "Alignment mode" in sheet "definitions".
+  is actually provided (see https://github.com/sarcalnet/curation/issues/64).
+- New "Alignment mode" ("O") field in the "cr" sheet for AT pointing mode
+  (https://github.com/sarcalnet/WG-actions/issues/1).
+- Add enumeration for "Alignment mode" in sheet "definitions"
+  (https://github.com/sarcalnet/WG-actions/issues/1).
 - The pointing information (columns "P", "Q", "R" in the "survey" sheet and
   columns "L", "M", and "N" in the "cr" sheet) are now mandatory only if the
-  pointing mode is not AUTOMATIC
+  pointing mode is not AUTOMATIC (see
+  https://github.com/sarcalnet/WG-actions/issues/1).
 - Align the naming if variable IDs for pointing angles to refer always to the
   boresight (form "azimuth/elevation_angle" into
   "boresight_azimuth/elevation_angle"). Columns "L" and "M" of the "cr" sheet
   and columns "N" and "o". of the "survey" sheet.
 - Fix validity ranges for CRS velocity in sheet "survey" columns "K", "L", and
   "M".
-- New mandatory field "License" (column "V") in the "site" sheet.
+- New mandatory field "License" (column "V") in the "site" sheet
+  (https://github.com/sarcalnet/mysppa-calvalportal-sarcalnet/issues/12).
 - New fields for "Unique (survey) campaign ID" and "Short (survey) campaign ID"
-  (columns "C" and "D") of sheet "survey"
+  (columns "C" and "D") of sheet "survey" (
+  https://github.com/sarcalnet/mysppa-calvalportal-sarcalnet/issues/13).
 
 *******************
 v1.6.0 (2026-09-01)
