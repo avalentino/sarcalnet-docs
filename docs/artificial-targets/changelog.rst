@@ -3,6 +3,19 @@ Change History
 ##############
 
 *******************
+v1.7.1 (2026-12-11)
+*******************
+
+- Improve description of the "License" filed (columns "V") in the "site" sheet.
+- Fix the validation and format of columns "AC" ("Electronic delay") and "AD"
+  ("Electronic Delay Accuracy") of sheet "cr'.
+- Update description of "Approximate Latitude" (columns "I") and "Approximate
+  Longitudes" (column "J") to remove "WGS84" (it is in the description and
+  units).
+- Small updates to the description of "Unique Site ID" (column "A") and "Unique
+  Target ID" (column "B") in the "unavailability" sheet. "
+
+*******************
 v1.7.0 (2026-12-07)
 *******************
 

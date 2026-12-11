@@ -12,8 +12,8 @@ Automatically computed as follows::
 
 with
 
-- SSSS: "Short Site ID" and
-- YY: "Primary Target Type ID".
+- ``SSSS``: "Short Site ID" and
+- ``YY``: "Primary Target Type ID".
 
 See also section 4.5.9.1 of the SARCalNet Handbook.
 
@@ -41,9 +41,9 @@ Unique target identifier computed automatically as follows::
 
 with
 
-- SSSS: "Short Site ID",
-- TT: "Target Type ID" and
-- DDDD: "Short Target ID".
+- ``SSSS``: "Short Site ID",
+- ``TT``: "Target Type ID" and
+- ``DDDD``: "Short Target ID".
 
 See also section 4.5.9.2 of the SARCalNet Handbook.
 

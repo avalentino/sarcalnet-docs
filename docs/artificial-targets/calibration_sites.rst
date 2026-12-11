@@ -438,12 +438,15 @@ License
 SPDX license ID (see https://spdx.org/licenses) or URL to the license text
 applicable to the data associated to the calibration site.
 
+"Public Domain" is also allowed.
+
 E.g. for the "Creative Commons Attribution 4.0 International" (CC-BY-4.0)
 license, one of the following options could be used:
 
 - CC-BY-4.0
 - https://spdx.org/licenses/CC-BY-4.0.html
 - https://creativecommons.org/licenses/by/4.0/legalcode
+- Public Domain
 
 :Field ID:
     ``license``

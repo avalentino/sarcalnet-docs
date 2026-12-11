@@ -176,9 +176,9 @@ This field is meant to optionally provide additional information w.r.t. to the
     --
 
 
-****************************
-Approximate Latitude (WGS84)
-****************************
+********************
+Approximate Latitude
+********************
 
 Approximate latitude of the calibrator expressed in the WGS84 coordinate system
 (EPSG:4979 or EPSG:4326). This field is mostly meant for visualization and to
@@ -188,16 +188,16 @@ proper reference system are provided in the survey sheet.
 :Field ID:
     ``approx_lat``
 :Units:
-    decimal deg
+    decimal deg (WGS84)
 :Required:
     mandatory
 :Validity range:
     -90 <= latitude <= 90
 
 
-*****************************
-Approximate Longitude (WGS84)
-*****************************
+*********************
+Approximate Longitude
+*********************
 
 Approximate longitude of the calibrator expressed in the WGS84 coordinate system
 (EPSG:4979 or EPSG:4326). This field is mostly meant for visualization and to
@@ -207,7 +207,7 @@ proper reference system are provided in the survey sheet.
 :Field ID:
     ``approx_lon``
 :Units:
-    decimal deg
+    decimal deg (WGS84)
 :Required:
     mandatory
 :Validity range:
